@@ -1,4 +1,3 @@
-Installation
 Copy the aiproofreader folder into mod/ in your Moodle codebase.
 Visit Site Administration -> Notifications to complete the install.
 Optionally review Site Administration -> Plugins -> Activity modules -> AI Proofreader to adjust the default AI instructions (the base proofreading philosophy and response format sent to the AI for every instance on the site).
