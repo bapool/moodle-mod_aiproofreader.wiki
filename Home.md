@@ -82,7 +82,7 @@ The AI gives **feedback only**. It never assigns a score. Grading stays with the
 
 | I want to… | Go here |
 |---|---|
-| Report a bug | [Issues]([your repo URL]/issues), please include your Moodle version, plugin version, and AI provider |
+| Report a bug | [Issues][([your repo URL]/issues)](https://github.com/bapool/moodle-mod_aiproofreader/issues), please include your Moodle version, plugin version, and AI provider |
 | Suggest a feature | [Issues]([your repo URL]/issues) with the label **enhancement** |
 | Ask a question or share how you use it | [Discussions]([your repo URL]/discussions) |
 | Contribute code | Fork the repo and open a pull request. Code must follow the [Moodle coding style](https://moodledev.io/general/development/policies/codingstyle) and pass `moodle-plugin-ci` checks. |
