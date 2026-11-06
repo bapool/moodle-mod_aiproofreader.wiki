@@ -49,7 +49,7 @@ The AI gives **feedback only**. It never assigns a grade. Grading stays with the
 
 - Moodle **4.5** or later
 - A configured **Moodle AI provider** (Site administration → AI). The plugin works with locally hosted models as well as hosted providers.
-- The companion plugin **[local_aiproofreaderreport](https://github.com/bapool/moodle-local_aiproofreaderreport)** (required, see below)
+- The companion plugin **[local_aiproofreaderreport](https://github.com/bapool/moodle-local_aiproofreaderreport)** (optional, see below)
 - *(Optional)* An OpenAI-compatible **vision model endpoint** for image input
 - *(Optional)* The Moodle **Google Drive repository** for picking Docs from Drive
 
@@ -57,7 +57,7 @@ The AI gives **feedback only**. It never assigns a grade. Grading stays with the
 
 ## Companion Plugin: AI Proofreader Report
 
-**[local_aiproofreaderreport](https://github.com/bapool/moodle-local_aiproofreaderreport)** is the required site-admin companion plugin. It provides:
+**[local_aiproofreaderreport](https://github.com/bapool/moodle-local_aiproofreaderreport)** is the optional site-admin companion plugin. It provides:
 
 - Usage overview by teacher, course, and AI model
 - Student and teacher survey results by question
